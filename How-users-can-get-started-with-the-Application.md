@@ -27,3 +27,31 @@
 
 - Click the search button and wait for the search results to be displayed
 
+## Installation and Setup
+
+- Clone this repository on that directory.
+
+git clone git@github.com:Andela-uibrahim/inverted-index.git
+
+Using HTTP;
+
+https://github.com/Andela-uibrahim/inverted-index.git
+
+- Navigate to the repo's folder on your computer.
+
+- Ensure you have Node.js installed.
+
+- Install the app's dependencies using npm.
+
+npm install
+
+Run tests in your terminal.
+
+npm test
+
+- Start the application.
+
+npm start
+
+This launches the app on your default browser on http://localhost:9000
+
