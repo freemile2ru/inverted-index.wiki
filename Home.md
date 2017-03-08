@@ -1,1 +1,1 @@
-## Welcome to the inverted-index Application wiki! an elastic search application design to complete checkpoint 1 of andela fellowship program.
+#### Welcome to the inverted-index Application wiki! an elastic search application design to complete checkpoint 1 of andela fellowship program.
