@@ -1,3 +1,5 @@
 - it can be used to search through books and match words in other words 
 - it can be use as a plagiarism checker
 - it can also be used to create and store indexes for uploaded files
+- The inverted file may be the database file itself, rather than its index.
+- It is the most popular data structure used in document retrieval systems, used on a large scale for example in search engines.
