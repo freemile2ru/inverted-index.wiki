@@ -1,0 +1,1 @@
+Files must have a specific structure for index to be created
