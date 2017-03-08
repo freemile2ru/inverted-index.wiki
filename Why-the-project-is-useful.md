@@ -1,0 +1,3 @@
+- it can be used to search through books and match words in other words 
+- it can be use as a plagiarism checker
+- it can also be used to create and store indexes for uploaded files
