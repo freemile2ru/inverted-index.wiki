@@ -31,11 +31,11 @@
 
 - Clone this repository on that directory.
 
-git clone git@github.com:Andela-uibrahim/inverted-index.git
+   git clone git@github.com:Andela-uibrahim/inverted-index.git
 
-Using HTTP;
+   Using HTTP;
 
-https://github.com/Andela-uibrahim/inverted-index.git
+   https://github.com/Andela-uibrahim/inverted-index.git
 
 - Navigate to the repo's folder on your computer.
 
@@ -43,15 +43,15 @@ https://github.com/Andela-uibrahim/inverted-index.git
 
 - Install the app's dependencies using npm.
 
-npm install
+   npm install
 
-Run tests in your terminal.
+- Run tests in your terminal.
 
-npm test
+   npm test
 
 - Start the application.
 
-npm start
+   npm start
 
-This launches the app on your default browser on http://localhost:9000
+- This launches the app on your default browser on http://localhost:9000
 
