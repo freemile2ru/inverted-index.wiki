@@ -1,4 +1,4 @@
-## Features
+## User Guild
 - Upload valid json book files (that have a text and title property) just like the example in the format bellow
 
 ```
