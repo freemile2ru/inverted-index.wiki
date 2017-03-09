@@ -1,5 +1,5 @@
-- [User Guild](#User Guild)
-- [Installation and Setup](#Installation and Setup)
+- [User Guild](#user-guild)
+- [Installation and Setup](#installation-and-setup)
 
 ## User Guild
 - Upload valid json book files (that have a text and title property) just like the example in the format bellow
